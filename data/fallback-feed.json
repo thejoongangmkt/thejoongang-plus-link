@@ -1,0 +1,38 @@
+{
+  "events": [],
+  "articles": [
+    {
+      "id": "21907",
+      "title": "한·미 軍 따로 지휘권 행사 추진…연합사 해체 수순",
+      "series": "News Espresso",
+      "date": "2026.12.03",
+      "publishedAt": "2026-12-03 07:31:00",
+      "image": "https://pds.joongang.co.kr/joongangplus/card/202612/95deb7f9-76fc-4e6a-92f1-43b2eab66dc9.jpg",
+      "url": "https://www.joongang.co.kr/newsletter/newsespresso/21907?utm_source=FBIG_linktree&utm_medium=owned",
+      "isFree": true,
+      "isVideo": false
+    },
+    {
+      "id": "25484015",
+      "title": "버핏의 마지막 픽…“나 죽으면 아내 줄 유산 90%는 이것”",
+      "series": "머니랩",
+      "date": "2026.12.03",
+      "publishedAt": "2026-12-03 05:00:00",
+      "image": "https://pds.joongang.co.kr/joongangplus/card/202612/304e1b9e-3f88-4592-872d-916c079ad6a5.jpg",
+      "url": "https://www.joongang.co.kr/article/25484015?utm_source=FBIG_linktree&utm_medium=owned",
+      "isFree": false,
+      "isVideo": false
+    },
+    {
+      "id": "25483961",
+      "title": "아들 장례식 찾아온 네타냐후에…그 아버지는 칼 겨눈 까닭",
+      "series": "더 스트롱: 권력자들",
+      "date": "2026.12.03",
+      "publishedAt": "2026-12-03 05:00:00",
+      "image": "https://pds.joongang.co.kr/joongangplus/card/202612/e8285122-df9c-4ee6-bf0e-ea47bfe14826.jpg",
+      "url": "https://www.joongang.co.kr/article/25483961?utm_source=FBIG_linktree&utm_medium=owned",
+      "isFree": false,
+      "isVideo": false
+    }
+  ]
+}

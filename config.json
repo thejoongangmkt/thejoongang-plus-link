@@ -1,0 +1,9 @@
+{
+  "googleSheetCsvUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRDHJSdKTBrypULo394_m-2F9w68NKbIVQ4uqGjGqTOKubJu8m3fiDcCdiemRF0VuTNklPZI6WYqCRw/pub?gid=0&single=true&output=csv",
+  "articleLimit": 20,
+  "cacheTtlSeconds": 300,
+  "utm": {
+    "source": "FBIG_link",
+    "medium": "owned"
+  }
+}

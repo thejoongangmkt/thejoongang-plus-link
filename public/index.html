@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>더중앙플러스 | The JoongAng Plus</title>
+    <meta
+      name="description"
+      content="인스타그램 너머, 더 깊은 지식과 인사이트. 더중앙플러스의 최신 아티클과 진행 중인 이벤트, 브랜드 스토리를 한눈에 만나보세요."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="더중앙플러스 | The JoongAng Plus" />
+    <meta
+      property="og:description"
+      content="인사이트를 더하다 더중앙플러스 — 최신 아티클과 이벤트, 공식 채널 안내"
+    />
+    <meta
+      property="og:image"
+      content="https://assets.joongang.co.kr/images/share/ja-opengraph-img-plus.png"
+    />
+    <meta name="theme-color" content="#FFFFFF" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-top">
+          <a
+            class="brand-logo-link"
+            href="https://www.joongang.co.kr/plus?utm_source=FBIG_linktree&utm_medium=owned"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="더중앙플러스 홈으로 이동"
+          >
+            <img
+              src="/logo-plus.png"
+              alt="The JoongAng Plus"
+              class="brand-logo"
+              width="210"
+              height="24"
+            />
+          </a>
+          <a
+            class="hero-pill-btn"
+            href="https://www.joongang.co.kr/plus?utm_source=FBIG_linktree&utm_medium=owned"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            구독 &amp; 홈 <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <h1 class="hero-title">
+          당신의 세상이 깊어지는 중,<br />
+          <span class="accent-text">더중앙플러스</span>
+        </h1>
+      </header>
+
+      <main class="sections" id="main-content">
+        <!-- Row 1: 이벤트(프로모션) — 진행 중인 이벤트가 없으면 자동으로 숨김 처리됩니다 -->
+        <section class="row-section" id="events-section" aria-labelledby="events-heading" hidden>
+          <div class="row-header">
+            <div class="row-title-group">
+              <h2 class="row-title" id="events-heading">놓치면 손해! 지금 참여할 이벤트</h2>
+              <span class="row-count-pill" id="events-count"></span>
+            </div>
+            <div class="row-controls" aria-label="이벤트 카드 넘기기">
+              <button type="button" class="nav-arrow" data-scroll-target="events-track" data-dir="-1" aria-label="이전 이벤트">‹</button>
+              <button type="button" class="nav-arrow" data-scroll-target="events-track" data-dir="1" aria-label="다음 이벤트">›</button>
+            </div>
+          </div>
+          <div class="swipe-track" id="events-track" role="region" aria-label="진행 중인 이벤트 목록"></div>
+        </section>
+
+        <!-- Row 2: 아티클 (최신 20개 + 더 많은 콘텐트 보러가기 카드) -->
+        <section class="row-section" id="articles-section" aria-labelledby="articles-heading">
+          <div class="row-header">
+            <div class="row-title-group">
+              <h2 class="row-title" id="articles-heading">오늘의 콘텐트 👀</h2>
+            </div>
+            <div class="row-controls" aria-label="아티클 카드 넘기기">
+              <button type="button" class="nav-arrow" data-scroll-target="articles-track" data-dir="-1" aria-label="이전 아티클">‹</button>
+              <button type="button" class="nav-arrow" data-scroll-target="articles-track" data-dir="1" aria-label="다음 아티클">›</button>
+            </div>
+          </div>
+          <div class="swipe-track" id="articles-track" role="region" aria-label="최신 아티클 목록">
+            <div class="skeleton-card" aria-hidden="true"></div>
+            <div class="skeleton-card" aria-hidden="true"></div>
+            <div class="skeleton-card" aria-hidden="true"></div>
+          </div>
+        </section>
+
+        <!-- Row 3: 알고보면 더 재밌는 더중앙플러스 🧡 -->
+        <section class="row-section" id="intro-section" aria-labelledby="intro-heading">
+          <div class="row-header">
+            <div class="row-title-group">
+              <h2 class="row-title" id="intro-heading">알고보면 더 재밌는 더중앙플러스 🧡</h2>
+            </div>
+            <div class="row-controls" aria-label="더중앙플러스 소개 카드 넘기기">
+              <button type="button" class="nav-arrow" data-scroll-target="intro-track" data-dir="-1" aria-label="이전 소개">‹</button>
+              <button type="button" class="nav-arrow" data-scroll-target="intro-track" data-dir="1" aria-label="다음 소개">›</button>
+            </div>
+          </div>
+          <div class="swipe-track" id="intro-track" role="region" aria-label="더중앙플러스 소개 목록"></div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <a
+          class="footer-cta"
+          href="https://www.joongang.co.kr/plus?utm_source=FBIG_linktree&utm_medium=owned"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <div>
+            <p class="footer-cta-eyebrow">The JoongAng Plus</p>
+            <p class="footer-cta-title">더 많은 프리미엄 콘텐트 보러가기</p>
+          </div>
+          <span class="footer-cta-btn">홈페이지 <span aria-hidden="true">→</span></span>
+        </a>
+        <p class="copyright">© JoongAng Ilbo Co., Ltd. All rights reserved.</p>
+      </footer>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
