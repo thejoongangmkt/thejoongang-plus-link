@@ -247,14 +247,7 @@ a {
 }
 
 .snippet-card--intro {
-  flex: 0 0 264px;
-}
-
-@media (min-width: 720px) {
-  .snippet-card--intro {
-    flex: 1 1 0;
-    min-width: 220px;
-  }
+  flex: 0 0 256px;
 }
 
 .card-thumb-wrap {
