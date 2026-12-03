@@ -21,7 +21,7 @@
 ## 로컬 실행
 
 ```bash
-npm start
+npm run local
 # http://127.0.0.1:3456 에서 확인
 ```
 
