@@ -2,10 +2,5 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "outputDirectory": "public",
   "cleanUrls": true,
-  "trailingSlash": false,
-  "functions": {
-    "api/feed.js": {
-      "includeFiles": "{config.json,data/**}"
-    }
-  }
+  "trailingSlash": false
 }

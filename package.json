@@ -5,8 +5,8 @@
   "type": "module",
   "description": "더중앙플러스(The JoongAng Plus) 인스타그램 프로필 링크(Link-in-bio) 웹 애플리케이션",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js"
+    "start": "node scripts/dev-server.js",
+    "dev": "node --watch scripts/dev-server.js"
   },
   "engines": {
     "node": ">=20.0.0"

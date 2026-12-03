@@ -1,7 +1,9 @@
 import { getFeedData } from '../lib/feedService.js';
 
 export default async function handler(req, res) {
-  const url = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
+  const host = req?.headers?.host || 'localhost';
+  const rawUrl = req?.url || '/api/feed';
+  const url = new URL(rawUrl, `http://${host}`);
   const forceRefresh = url.searchParams.get('refresh') === '1';
   const demoEvent = url.searchParams.get('demoEvent') === '1';
 
